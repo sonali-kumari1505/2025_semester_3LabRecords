@@ -1,0 +1,1 @@
+ruct Node * ptr=create(coef,exp);
